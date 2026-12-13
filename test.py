@@ -4,4 +4,4 @@ print ("hello world")
 
 pio run -t upload — flashes the ESP32-S3
 
-pio device monitor — opens the 115200 baud Serial Monitor
+pio device monitor — opens the 115200 baud Serial Monitor~
