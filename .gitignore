@@ -1,1 +1,57 @@
 .history/
+# --- Local History & Scratch Folders ---
+.history/
+# Uncomment the line below if you want to exclude the entire Practise folder
+# Practise/
+
+# --- Secrets & Environment Variables (NEVER commit these) ---
+.env
+.env.local
+.env.*.local
+secrets.h
+**/secrets.h
+
+# --- Windows, macOS & Editor Clutter ---
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
+
+# --- Firmware / PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+*.bin
+*.elf
+
+# --- Frontend & Node.js Backend (React, Vite, Next.js, Express) ---
+node_modules/
+dist/
+build/
+.next/
+.vite/
+.cache/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- Python Backend (FastAPI, Flask, Django) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.sqlite3
+*.db
+
+# --- KiCad Auto-Backups & Lock Files ---
+*-backups/
+*.lck
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
