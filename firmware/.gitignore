@@ -3,3 +3,6 @@
 .vscode/c_cp_properties.json
 .vscode/launch.json
 .vscode/ipch
+.pio/
+firmware/.vscode/c_cpp_properties.json
+firmware/.vscode/launch.json
