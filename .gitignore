@@ -55,3 +55,6 @@ env/
 fp-info-cache
 *.kicad_pcb-bak
 *.kicad_sch-bak
+
+c_cpp_properties.json
+*.lck
